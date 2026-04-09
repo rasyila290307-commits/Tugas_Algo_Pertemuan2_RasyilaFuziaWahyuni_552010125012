@@ -1,0 +1,27 @@
+# Fungsi untuk validasi nilai
+def validasi_nilai(nilai):
+    if 0 <= nilai <= 100:
+        return True
+    else:
+        return False
+# Fungsi untuk menentukan grade
+def tentukan_grade(nilai):
+    if nilai >= 85:
+        return "A"
+    elif nilai >= 70:
+        return "B"
+    elif nilai >= 60:
+        return "C"
+    elif nilai >= 50:
+        return "D"
+    else:
+        return "E"
+# Program utama
+nilai = float(input("Masukkan nilai mahasiswa (0-100): "))
+# Validasi nilai
+if validasi_nilai(nilai):
+    grade = tentukan_grade(nilai)
+    print("Nilai:", nilai)
+    print("Grade:", grade)
+else:
+    print("Nilai tidak valid! Harus antara 0 sampai 100.")
